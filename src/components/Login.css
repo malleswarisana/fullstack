@@ -1,0 +1,81 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #eef2ff, #dbeafe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  width: 360px;
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  background: #e9d5ff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 10px;
+  font-size: 22px;
+}
+
+.card h2 {
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 14px;
+  border-radius: 8px;
+  border: none;
+  background: #f3f4f6;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #9333ea;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #7e22ce;
+}
+
+.sos-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
